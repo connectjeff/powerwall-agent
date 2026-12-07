@@ -25,7 +25,25 @@ A Codex plugin for Tesla Fleet API energy sites. It reads live solar, battery, h
    export TESLA_REGION=na
    ```
 
-Ask Codex: “Show my Powerwall status,” “Compare solar production and home consumption this week,” or “Set my backup reserve to 30%.” Site selection may be needed when more than one site is present. This plugin does not automatically poll, store history, schedule alerts, or refresh credentials.
+Site selection may be needed when more than one site is present. This plugin does not automatically poll, store history, schedule alerts, or refresh credentials.
+
+## Example prompts
+
+Ask Codex:
+
+- “List my Tesla energy sites.”
+- “Show my current solar production, home usage, Powerwall charge and power, and grid import or export.”
+- “Compare my solar production, home energy use, battery activity, and grid imports and exports over the past week.”
+- “Show my backup event history for the past month, including how long each event lasted.”
+- “What are my current Powerwall settings, including backup reserve, operating mode, and Storm Watch?”
+- “Show my electricity tariff, including the utility plan and available time-of-use rates.”
+- “Set my Powerwall backup reserve to 30%.”
+- “Switch my Powerwall to self-powered mode.”
+- “Switch my Powerwall to time-based control.”
+- “Enable Storm Watch for my Powerwall.”
+- “Disable Storm Watch for my Powerwall.”
+
+Available data and controls depend on the site and the permissions granted to your Tesla application.
 
 ## Command line
 

@@ -1,0 +1,15 @@
+{
+  "name": "powerwall-agent",
+  "version": "0.1.0",
+  "description": "Monitor and control Tesla energy sites using the Fleet API.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tesla Powerwall",
+    "shortDescription": "Monitor solar, battery, and grid energy.",
+    "longDescription": "Inspect live and historical Tesla energy data and update Powerwall settings using the Tesla Fleet API.",
+    "developerName": "Powerwall Agent",
+    "category": "Utilities",
+    "capabilities": [],
+    "defaultPrompt": ["Show my Powerwall and solar status.", "Compare my energy usage and solar production this week.", "Set my Powerwall backup reserve to 30%."]
+  }
+}
